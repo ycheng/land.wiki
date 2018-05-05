@@ -8,8 +8,13 @@ Todo / Technical:
        * 輸入 "忠孝東路" 會查到新北市汐止區的忠孝東路, 但是查不到台北市忠孝東路.
        * 輸入 "忠孝東路三段" 才會查到台北市忠孝東路一段.
 
+
 Todo / Policy:
 * 問題: 開放資料對於地政問題是否有幫助 ?
+
+Technical Details:
+* http://twland.ronny.tw/
+  * https://g0v.hackpad.tw/ZrNxaKVn8jt
 
 Related Link:
 
