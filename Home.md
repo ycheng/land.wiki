@@ -7,7 +7,7 @@ Related Link:
 
 * 內政部 地政司: https://www.land.moi.gov.tw
 * 土地徵收條例: http://law.moj.gov.tw/Law/LawSearchResult.aspx?p=A&t=A1A2E1F1&k1=%E5%9C%9F%E5%9C%B0%E5%BE%B5%E6%94%B6%E6%A2%9D%E4%BE%8B
-
+* 土地法: http://law.moj.gov.tw/LawClass/LawContentIf.aspx?PCODE=D0060001
 
 People:
 * 徐世榮
