@@ -15,6 +15,7 @@ Todo / Policy:
 Technical Details:
 * http://twland.ronny.tw/
   * https://g0v.hackpad.tw/ZrNxaKVn8jt
+  * 地號 to 多邊形之經緯度 http://twland.ronny.tw/index/search?lands[]=PC0309,1152000
 
 Related Link:
 
