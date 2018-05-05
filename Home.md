@@ -1,6 +1,9 @@
 Welcome to the land wiki!
 
-Todo:
+Todo / Technical:
+* 經緯度, 地號, 住址, 地圖 mapping.
+
+Todo / Policy:
 * 問題: 開放資料對於地政問題是否有幫助 ?
 
 Related Link:
