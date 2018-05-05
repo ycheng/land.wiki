@@ -10,7 +10,8 @@ Related Link:
 * 土地法: http://law.moj.gov.tw/LawClass/LawContentIf.aspx?PCODE=D0060001
 
 People:
-* 徐世榮, fb=https://www.facebook.com/srshiu
+* 徐世榮
+  * https://www.facebook.com/srshiu
 
 Misc:
 * 土地徵收法條
