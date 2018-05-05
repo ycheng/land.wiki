@@ -2,6 +2,11 @@ Welcome to the land wiki!
 
 Todo / Technical:
 * 經緯度, 地號, 住址, 地圖 mapping.
+  * Open Street Map: https://www.openstreetmap.org/
+    * 不能輸入中文住址, 看起來是因為沒有中文斷詞.
+       * 例如: 輸入 "台北市 忠孝東路", "台北市忠孝東路" 都會查不到東西
+       * 輸入 "忠孝東路" 會查到新北市汐止區的忠孝東路, 但是查不到台北市忠孝東路.
+       * 輸入 "忠孝東路三段" 才會查到台北市忠孝東路一段.
 
 Todo / Policy:
 * 問題: 開放資料對於地政問題是否有幫助 ?
