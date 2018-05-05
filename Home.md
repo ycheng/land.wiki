@@ -16,6 +16,7 @@ Technical Details:
 * http://twland.ronny.tw/
   * https://g0v.hackpad.tw/ZrNxaKVn8jt
   * 地號 to 多邊形之經緯度 http://twland.ronny.tw/index/search?lands[]=PC0309,1152000
+  * https://taft.coa.gov.tw/rsm/Geo_OP.aspx?SID=PC0309&NID=11520000
 
 Related Link:
 
